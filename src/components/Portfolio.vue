@@ -26,7 +26,7 @@
           <p class="hero-greeting">Hi there 👋, I'm</p>
           <h1 class="hero-name">Michael Bankole</h1>
           <h2 class="hero-title">Frontend Engineer and Mobile Engineer</h2>
-          <p class="hero-bio">I craft fast, scalable web and mobile applications, turning complex requirements into clean, intuitive user experiences. I've shipped real-time tracking apps, AI-powered chatbots, role-based dashboards, and cross-platform mobile apps using React, React Native, TypeScript, and Next.js.</p>
+          <p class="hero-bio">I craft fast, scalable web and mobile applications, turning complex requirements into clean, intuitive user experiences. I've shipped native iOS social apps, real-time tracking platforms, AI-powered chatbots, role-based dashboards, and cross-platform mobile apps using React, React Native, Swift, TypeScript, and Next.js.</p>
           <div class="hero-cta">
             <a href="#projects" class="btn-primary">View Projects</a>
             <a href="#contact" class="btn-outline">Get in Touch</a>
@@ -52,9 +52,9 @@
         <h2 class="section-title">About Me</h2>
         <div class="about-grid">
           <div class="about-text">
-            <p>I'm a <strong>Frontend Engineer and Mobile Engineer</strong> with almost 4 years of experience building scalable web and mobile applications across startup and enterprise environments. I specialise in the <strong>React / React Native / Next.js / Vue.js</strong> ecosystem and love turning complex problems into clean, intuitive interfaces.</p>
-            <p>I've shipped products used by schools, government agencies, and logistics companies — including real-time tracking systems, AI-powered chatbots, ride-hailing apps, and content management platforms.</p>
-            <p>I'm fluent in TypeScript, state management (Redux, Zustand, TanStack Query), real-time features (WebSockets, SignalR), and integrating REST APIs at scale.</p>
+            <p>I'm a <strong>Frontend Engineer and Mobile Engineer</strong> with almost 4 years of experience building scalable web and mobile applications across startup and enterprise environments. I specialise in the <strong>React / React Native / Swift / Next.js / Vue.js</strong> ecosystem and love turning complex problems into clean, intuitive interfaces.</p>
+            <p>I've shipped products across social media, education, government, and logistics — including a native iOS microblogging app, real-time tracking systems, AI-powered chatbots, ride-hailing apps, and content management platforms.</p>
+            <p>I'm fluent in TypeScript and Swift, state management (Redux, Zustand, TanStack Query), real-time features (WebSockets, SignalR), identity verification (Dojah), and integrating REST APIs at scale.</p>
             <p>Outside code, I enjoy reading, watching football, and exploring finance and economics.</p>
           </div>
           <div class="stats-grid">
@@ -63,11 +63,11 @@
               <span class="stat-label">Years Experience</span>
             </div>
             <div class="stat-card">
-              <span class="stat-num">5<span class="accent">+</span></span>
+              <span class="stat-num">8<span class="accent">+</span></span>
               <span class="stat-label">Real Life Projects</span>
             </div>
             <div class="stat-card">
-              <span class="stat-num">3<span class="accent">+</span></span>
+              <span class="stat-num">4<span class="accent">+</span></span>
               <span class="stat-label">Industries</span>
             </div>
             <div class="stat-card">
@@ -101,7 +101,7 @@
         <div class="projects-grid">
           <div class="project-card" v-for="p in projects" :key="p.title">
             <div class="project-img-wrap">
-              <img :src="p.img" :alt="p.title" class="project-img" />
+              <img :src="p.img" :alt="p.title" class="project-img" :style="p.imgPosition ? { objectPosition: p.imgPosition } : null" />
               <div class="project-overlay">
                 <a v-if="p.live" :href="p.live" target="_blank" class="overlay-btn">Live ↗</a>
                 <a v-if="p.github" :href="p.github" target="_blank" class="overlay-btn">GitHub</a>
@@ -172,6 +172,7 @@
 </template>
 
 <script>
+import trewliImg from '../assets/project-trewli.png';
 import chatbotImg from '../assets/project-chatbot1.png';
 import cmsImg from '../assets/project-cms.png';
 import trackerImg from '../assets/project-tracker.png';
@@ -188,16 +189,26 @@ export default {
       scrolled: false,
       menuOpen: false,
       visibleSections: { about: false, skills: false, projects: false, experience: false, contact: false },
-      badges: ['React', 'React Native', 'Next.js', 'Vue.js', 'TypeScript', 'Expo'],
+      badges: ['React', 'React Native', 'Swift', 'Next.js', 'Vue.js', 'TypeScript', 'Expo'],
       skillGroups: [
-        { label: 'Languages', items: ['TypeScript', 'JavaScript (ES6+)', 'HTML5', 'CSS3'] },
-        { label: 'Frameworks', items: ['React.js', 'React Native', 'Next.js', 'Vue.js', 'Expo'] },
+        { label: 'Languages', items: ['TypeScript', 'JavaScript (ES6+)', 'Swift', 'HTML5', 'CSS3'] },
+        { label: 'Frameworks', items: ['React.js', 'React Native', 'SwiftUI', 'Next.js', 'Vue.js', 'Expo'] },
         { label: 'State Management', items: ['Redux Toolkit', 'Zustand', 'TanStack Query', 'Redux Persist'] },
         { label: 'Styling', items: ['Tailwind CSS', 'Bootstrap', 'Styled Components', 'Nativewind'] },
-        { label: 'APIs & Real-time', items: ['REST APIs', 'WebSocket', 'SignalR', 'Google Maps API'] },
-        { label: 'Tools & DevOps', items: ['Git', 'GitHub', 'Vercel', 'Jira', 'Linear', 'Figma'] },
+        { label: 'APIs & Real-time', items: ['REST APIs', 'WebSocket', 'SignalR', 'Google Maps API', 'Dojah'] },
+        { label: 'Tools & DevOps', items: ['Git', 'GitHub', 'Xcode', 'Vercel', 'Jira', 'Linear', 'Figma'] },
       ],
       projects: [
+        {
+          title: 'Trewli – Verified Social Network',
+          type: 'Mobile',
+          desc: 'Architected and built a native iOS microblogging app, migrating from React Native (Expo & CLI) to Swift for native performance and UX. Includes Dojah NIN & facial verification, onboarding, dynamic home feed, post creation, post details, and notifications.',
+          tags: ['Swift', 'iOS', 'Dojah', 'React Native'],
+          live: 'https://trewli.com',
+          github: null,
+          img: trewliImg,
+          imgPosition: 'top',
+        },
         {
           title: 'AI Chatbot for Schools',
           type: 'Web',
@@ -278,6 +289,8 @@ export default {
           period: 'Oct 2025 – Present',
           type: 'Full Time',
           points: [
+            'Architected and built Trewli, a native iOS social media (microblogging) app, evaluating and migrating the stack from React Native (Expo) and React Native CLI to Swift to achieve the required native performance and UX feel.',
+            'Developed Trewli’s core product flows and identity verification, integrating Dojah for NIN and facial verification alongside the welcome screen, onboarding, dynamic home feed, post creation, post details, notifications, and reusable UI components.',
             'Built role-based ANSAA dashboard managing 1000+ signage assets, reducing manual tracking by 40%.',
             'Developed driver-side of ride-hailing app (React Native + Expo) with real-time WebSocket trip coordination.',
             'Integrated Redux Toolkit, Redux Persist, TanStack Query for resilient state and server-state management.',

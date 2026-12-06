@@ -10,17 +10,19 @@ Skilled in enhancing application performance and user engagement through real-ti
 secure authentication flows, and responsive design. Dedicated to writing clean, maintainable
 code that drives product reliability.
 SKILLS:
-● Languages: TypeScript, JavaScript (ES6+), HTML5, CSS3.
-● Frameworks: React.js, React Native, Next.js, Vue.js.
+● Languages: TypeScript, JavaScript (ES6+), Swift, HTML5, CSS3.
+● Frameworks: React.js, React Native, SwiftUI, Next.js, Vue.js.
 ● State Management: Redux Toolkit, Zustand, TanStack Query.
 ● Styling: CSS, Bootstrap, Tailwind CSS
-● APIs and Tools: REST APIs, WebSocket, Google Maps API, SignalR.
+● APIs and Tools: REST APIs, WebSocket, Google Maps API, SignalR, Dojah.
 ● Version Control: Git, GitHub
 ● Project Management Tools: Jira, Slack, Trello, Linear, Asana.
 ● AI Tools: Claude, ChatGPT, GitHub Copilot
 WORK EXPERIENCE
 Glidex Technology, Nigeria Oct 2025 – Present
 Frontend Engineer – Full Time
+● Architected and built Trewli, a native iOS social media (microblogging) app, evaluating and migrating the stack from React Native (Expo) and React Native CLI to Swift to achieve the required native performance and UX feel.
+● Developed Trewli’s core product flows and identity verification, integrating Dojah for NIN and facial verification alongside the welcome screen, onboarding, dynamic home feed, post creation, post details, notifications, and reusable UI components.
 ● Built a role-based dashboard for the Anambra State Government advertising agency, enabling
 management of 1000+ signage assets and providing data-driven insight through an intuitive
 administrative interface, reducing manual tracking time by 40% based on internal operations
