@@ -26,7 +26,7 @@
           <p class="hero-greeting">Hi there 👋, I'm</p>
           <h1 class="hero-name">Michael Bankole</h1>
           <h2 class="hero-title">Frontend Engineer and Mobile Engineer</h2>
-          <p class="hero-bio">I craft fast, scalable web and mobile applications, turning complex requirements into clean, intuitive user experiences. I've shipped native iOS social apps, real-time tracking platforms, AI-powered chatbots, role-based dashboards, and cross-platform mobile apps using React, React Native, Swift, TypeScript, and Next.js.</p>
+          <p class="hero-bio">I craft fast, scalable web and mobile applications, turning complex requirements into clean, intuitive user experiences. I've shipped native iOS social apps, e-commerce platforms, real-time tracking systems, AI-powered chatbots, role-based dashboards, and cross-platform mobile apps using React, React Native, Swift, TypeScript, and Next.js.</p>
           <div class="hero-cta">
             <a href="#projects" class="btn-primary">View Projects</a>
             <a href="#contact" class="btn-outline">Get in Touch</a>
@@ -53,7 +53,7 @@
         <div class="about-grid">
           <div class="about-text">
             <p>I'm a <strong>Frontend Engineer and Mobile Engineer</strong> with almost 4 years of experience building scalable web and mobile applications across startup and enterprise environments. I specialise in the <strong>React / React Native / Swift / Next.js / Vue.js</strong> ecosystem and love turning complex problems into clean, intuitive interfaces.</p>
-            <p>I've shipped products across social media, education, government, and logistics — including a native iOS microblogging app, real-time tracking systems, AI-powered chatbots, ride-hailing apps, and content management platforms.</p>
+            <p>I've shipped products across social media, e-commerce, education, government, and logistics — including a native iOS microblogging app, online supermarkets and marketplaces, real-time tracking systems, AI-powered chatbots, ride-hailing apps, and content management platforms.</p>
             <p>I'm fluent in TypeScript and Swift, state management (Redux, Zustand, TanStack Query), real-time features (WebSockets, SignalR), identity verification (Dojah), and integrating REST APIs at scale.</p>
             <p>Outside code, I enjoy reading, watching football, and exploring finance and economics.</p>
           </div>
@@ -63,11 +63,11 @@
               <span class="stat-label">Years Experience</span>
             </div>
             <div class="stat-card">
-              <span class="stat-num">8<span class="accent">+</span></span>
+              <span class="stat-num">9<span class="accent">+</span></span>
               <span class="stat-label">Real Life Projects</span>
             </div>
             <div class="stat-card">
-              <span class="stat-num">4<span class="accent">+</span></span>
+              <span class="stat-num">5<span class="accent">+</span></span>
               <span class="stat-label">Industries</span>
             </div>
             <div class="stat-card">
@@ -173,6 +173,7 @@
 
 <script>
 import trewliImg from '../assets/project-trewli.png';
+import mmartImg from '../assets/project-mmartplus.jpg';
 import chatbotImg from '../assets/project-chatbot1.png';
 import cmsImg from '../assets/project-cms.png';
 import trackerImg from '../assets/project-tracker.png';
@@ -207,6 +208,16 @@ export default {
           live: 'https://trewli.com',
           github: null,
           img: trewliImg,
+          imgPosition: 'top',
+        },
+        {
+          title: 'M-Mart Plus – Online Supermarket',
+          type: 'Web',
+          desc: 'Redesigned and enhanced an online grocery & supermarket platform in Lagos with category browsing, product search, cart workflows, and performance optimization — achieving a 15% increase in site speed.',
+          tags: ['React.js', 'TypeScript', 'Redux', 'Tailwind CSS'],
+          live: 'https://mmartplus.com/',
+          github: null,
+          img: mmartImg,
           imgPosition: 'top',
         },
         {
